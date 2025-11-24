@@ -1,0 +1,183 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #222;
+}
+
+.navbar .nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+}
+
+.navbar .nav-menu li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar .nav-menu li .btn {
+  background: #ff6b6b;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+/* Logo */
+.logo-img {
+  height: 50px;
+  width: auto;
+}
+
+.testimonials {
+  padding: 80px 8%;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.testimonials-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card p {
+  font-size: 16px;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.testimonial-card h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.testimonial-card span {
+  font-size: 14px;
+  color: #666;
+}
+
+.testimonial-card iframe {
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 25px 8%;
+  background: #222;
+  color: #fff;
+}
+body {
+  background: #fff0f5; /* Lavender blush / soft pink */
+  color: #000;
+  font-family: "Poppins", sans-serif;
+}
+.testimonials {
+  padding: 80px 8%;
+  text-align: center;
+  background: #ffe6f0; /* soft pink background */
+}
+
+.testimonials h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #d63384;
+}
+
+.testimonials-grid {
+  display: flex;
+  flex-direction: column; /* stack testimonials vertically */
+  gap: 25px;
+  align-items: center; /* center each card horizontally */
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px; /* controls the card width */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.testimonials {
+  padding: 80px 8%;
+  text-align: center;
+  background: #ffe6f0; /* soft pink background */
+}
+
+.testimonials h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #d63384;
+}
+
+.testimonials-grid {
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  gap: 25px;
+  align-items: center; /* center horizontally */
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px; /* control card width */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center; /* center text inside cards */
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.testimonial-card .stars {
+  font-size: 20px;
+  color: #ffb400; /* gold stars */
+  margin-bottom: 10px;
+}
+
+.testimonial-card h4 {
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+}
